@@ -158,3 +158,8 @@ Folders you can change with environment variables: `EGY_MODELS_DIR` (default `./
 
 ## Credits
 Speech-to-text: Cohere Labs, `cohere-transcribe-2.0`. Text-to-speech: Trelis Research, `egyptian-arabic-tts-research`, built on OpenBMB `VoxCPM2`. The example recording `examples/arabic-egyptian.mp3` is a sample call; make sure you are allowed to publish it before you upload this repository.
+
+## Future plan
+This project is a starting point for an Egyptian Arabic call center agent, using simple RAG or Graph RAG with ReAct-style reasoning. The speech models work today; the agent and retrieval are planned and not built yet.
+
+![Planned workflow: speech to text, agent with RAG or Graph RAG, text to speech](docs/future_plan_workflow.png)
