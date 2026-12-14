@@ -1,0 +1,26 @@
+# Egyptian Arabic speech-to-text + text-to-speech.  Every version below is pinned to the exact set that was tested.
+# Tested: Python 3.11 and 3.12, Linux, with an NVIDIA GPU and with CPU only. Needs git and ffmpeg installed on the system.
+# CPU-only machine? Install the small CPU build of PyTorch FIRST (see README), then run: pip install -r requirements.txt
+#
+# Full list of every package and version (for an exact copy of the tested environment): requirements-lock.txt
+
+# PyTorch
+torch==2.8.0
+torchaudio==2.8.0
+torchcodec==0.7.0
+
+# Audio and numbers
+numpy==2.4.6
+soundfile==0.13.1
+librosa==0.11.0
+accelerate==1.16.0
+
+# Speech to text (CohereLabs/cohere-transcribe-2.0) needs a very recent transformers: pinned to a tested commit
+transformers[torch,audio] @ git+https://github.com/huggingface/transformers@ed2cd1f4febbf842ab523a646d592fc749d51143
+
+# Text to speech (Trelis/egyptian-arabic-tts-research) runs on the VoxCPM package: pinned to a tested commit
+voxcpm @ git+https://github.com/OpenBMB/VoxCPM.git@cce58a5b59303c9bd63d12f23afe6a49a4a80c59
+
+# Web app and notebook
+streamlit==1.68.0
+ipykernel==7.4.0

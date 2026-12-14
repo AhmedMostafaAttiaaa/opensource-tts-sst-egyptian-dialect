@@ -1,0 +1,692 @@
+# Every package of the tested environment, with exact versions (Python 3.12, Linux x86-64, NVIDIA GPU build of PyTorch).
+# Created with: uv pip compile requirements.txt --python-version 3.12
+# Use it only if you want an exact copy:   pip install -r requirements-lock.txt
+# CPU-only? Do NOT use this file as it is (it installs the large GPU build of PyTorch). Use requirements.txt after the
+# CPU-PyTorch step in the README.
+accelerate==1.16.0
+    # via
+    #   -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+    #   transformers
+addict==2.4.0
+    # via voxcpm
+aiohappyeyeballs==2.7.1
+    # via aiohttp
+aiohttp==3.14.5
+    # via fsspec
+aiosignal==1.4.0
+    # via aiohttp
+aliyun-python-sdk-core==2.16.1
+    # via
+    #   aliyun-python-sdk-kms
+    #   oss2
+aliyun-python-sdk-kms==2.16.5
+    # via oss2
+altair==6.4.0
+    # via streamlit
+annotated-doc==0.0.7
+    # via
+    #   fastapi
+    #   typer
+annotated-types==0.8.0
+    # via pydantic
+antlr4-python3-runtime==4.9.3
+    # via
+    #   hydra-core
+    #   omegaconf
+anyascii==0.3.3
+    # via textsearch
+anyio==4.16.0
+    # via
+    #   fastapi
+    #   gradio
+    #   httpx
+    #   httpx2
+    #   starlette
+    #   streamlit
+argbind==0.3.9
+    # via voxcpm
+asttokens==3.0.2
+    # via stack-data
+attrs==26.1.0
+    # via
+    #   aiohttp
+    #   jsonschema
+    #   referencing
+audioread==3.1.0
+    # via librosa
+brotli==1.2.1
+    # via gradio
+certifi==2026.11.20
+    # via
+    #   httpcore
+    #   httpx
+    #   requests
+cffi==2.1.1
+    # via
+    #   cryptography
+    #   soundfile
+charset-normalizer==3.5.3
+    # via requests
+click==8.5.1
+    # via
+    #   huggingface-hub
+    #   streamlit
+    #   uvicorn
+    #   wetext
+cloudpickle==3.1.3
+    # via joblib
+comm==0.2.3
+    # via ipykernel
+contourpy==1.4.0
+    # via matplotlib
+contractions==0.1.73
+    # via wetext
+crcmod==1.7
+    # via oss2
+cryptography==51.0.1
+    # via
+    #   aliyun-python-sdk-core
+    #   modelscope-hub
+cycler==0.12.1
+    # via matplotlib
+datasets==3.6.0
+    # via voxcpm
+debugpy==1.8.22
+    # via ipykernel
+decorator==5.3.2
+    # via librosa
+dill==0.3.8
+    # via
+    #   datasets
+    #   multiprocess
+docstring-parser==0.18.0
+    # via argbind
+einops==0.8.2
+    # via voxcpm
+executing==2.3.0
+    # via stack-data
+fastapi==0.168.0
+    # via gradio
+filelock==4.5.3
+    # via
+    #   datasets
+    #   huggingface-hub
+    #   modelscope
+    #   modelscope-hub
+    #   torch
+fonttools==4.69.1
+    # via matplotlib
+frozenlist==1.8.0
+    # via
+    #   aiohttp
+    #   aiosignal
+fsspec==2025.3.0
+    # via
+    #   datasets
+    #   gradio-client
+    #   huggingface-hub
+    #   torch
+funasr==1.4.29
+    # via voxcpm
+gradio==6.33.0
+    # via voxcpm
+gradio-client==2.7.2
+    # via
+    #   gradio
+    #   hf-gradio
+groovy==0.1.2
+    # via gradio
+h11==0.16.0
+    # via
+    #   httpcore
+    #   httpcore2
+    #   uvicorn
+hf-gradio==0.4.1
+    # via gradio
+hf-xet==1.8.2
+    # via huggingface-hub
+httpcore==1.0.9
+    # via httpx
+httpcore2==2.18.1
+    # via httpx2
+httpx==0.29.0
+    # via
+    #   gradio
+    #   gradio-client
+    #   safehttpx
+    #   spaces
+httpx2==2.18.1
+    # via huggingface-hub
+huggingface-hub==2.7.0
+    # via
+    #   accelerate
+    #   datasets
+    #   funasr
+    #   gradio
+    #   gradio-client
+    #   kernels
+    #   tokenizers
+    #   transformers
+    #   voxcpm
+hydra-core==1.3.8
+    # via funasr
+idna==3.22
+    # via
+    #   anyio
+    #   httpx
+    #   httpx2
+    #   requests
+    #   yarl
+inflect==7.6.0
+    # via voxcpm
+ipykernel==7.4.0
+    # via -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+ipython==9.19.1
+    # via ipykernel
+ipython-pygments-lexers==1.2.0
+    # via ipython
+itsdangerous==2.2.0
+    # via streamlit
+jaconv==0.5.0
+    # via funasr
+jamo==0.4.1
+    # via funasr
+jaraco-functools==4.6.0
+    # via inflect
+jedi==0.20.2
+    # via ipython
+jieba==0.42.1
+    # via funasr
+jinja2==3.1.6
+    # via
+    #   altair
+    #   gradio
+    #   pydeck
+    #   torch
+jmespath==1.1.0
+    # via aliyun-python-sdk-core
+joblib==1.6.0
+    # via
+    #   librosa
+    #   pynndescent
+    #   scikit-learn
+jsonschema==4.26.0
+    # via altair
+jsonschema-specifications==2025.9.1
+    # via jsonschema
+jupyter-client==8.10.0
+    # via ipykernel
+jupyter-core==5.9.1
+    # via
+    #   ipykernel
+    #   jupyter-client
+kaldifst==1.9.2
+    # via wetext
+kaldiio==2.18.1
+    # via funasr
+kernels==0.19.1
+    # via transformers
+kiwisolver==1.5.1
+    # via matplotlib
+lazy-loader==0.6
+    # via librosa
+librosa==0.11.0
+    # via
+    #   -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+    #   funasr
+    #   voxcpm
+llvmlite==0.50.0
+    # via
+    #   numba
+    #   pynndescent
+markdown-it-py==4.3.0
+    # via rich
+markupsafe==3.0.4
+    # via
+    #   gradio
+    #   jinja2
+matplotlib==3.11.2
+    # via voxcpm
+matplotlib-inline==0.2.2
+    # via
+    #   ipykernel
+    #   ipython
+mdurl==0.1.2
+    # via markdown-it-py
+modelscope==1.40.3
+    # via
+    #   funasr
+    #   voxcpm
+modelscope-hub==0.7.3
+    # via modelscope
+more-itertools==11.2.1
+    # via
+    #   inflect
+    #   jaraco-functools
+mpmath==1.3.0
+    # via sympy
+msgpack==1.2.4
+    # via librosa
+multidict==7.2.1
+    # via
+    #   aiohttp
+    #   yarl
+multiprocess==0.70.16
+    # via datasets
+narwhals==2.31.0
+    # via
+    #   altair
+    #   scikit-learn
+nest-asyncio2==1.7.4
+    # via ipykernel
+networkx==3.7
+    # via torch
+numba==0.68.1
+    # via
+    #   librosa
+    #   pynndescent
+    #   umap-learn
+numpy==2.4.6
+    # via
+    #   -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+    #   accelerate
+    #   contourpy
+    #   datasets
+    #   funasr
+    #   gradio
+    #   kaldiio
+    #   librosa
+    #   matplotlib
+    #   numba
+    #   pandas
+    #   pydeck
+    #   pynndescent
+    #   scikit-learn
+    #   scipy
+    #   soundfile
+    #   soxr
+    #   streamlit
+    #   tensorboardx
+    #   torch-complex
+    #   transformers
+    #   umap-learn
+nvidia-cublas-cu12==12.8.4.1
+    # via
+    #   nvidia-cudnn-cu12
+    #   nvidia-cusolver-cu12
+    #   torch
+nvidia-cuda-cupti-cu12==12.8.90
+    # via torch
+nvidia-cuda-nvrtc-cu12==12.8.93
+    # via torch
+nvidia-cuda-runtime-cu12==12.8.90
+    # via torch
+nvidia-cudnn-cu12==9.10.2.21
+    # via torch
+nvidia-cufft-cu12==11.3.3.83
+    # via torch
+nvidia-cufile-cu12==1.13.1.3
+    # via torch
+nvidia-curand-cu12==10.3.9.90
+    # via torch
+nvidia-cusolver-cu12==11.7.3.90
+    # via torch
+nvidia-cusparse-cu12==12.5.8.93
+    # via
+    #   nvidia-cusolver-cu12
+    #   torch
+nvidia-cusparselt-cu12==0.7.1
+    # via torch
+nvidia-nccl-cu12==2.27.3
+    # via torch
+nvidia-nvjitlink-cu12==12.8.93
+    # via
+    #   nvidia-cufft-cu12
+    #   nvidia-cusolver-cu12
+    #   nvidia-cusparse-cu12
+    #   torch
+nvidia-nvtx-cu12==12.8.90
+    # via torch
+omegaconf==2.3.1
+    # via
+    #   funasr
+    #   hydra-core
+opentelemetry-api==1.46.1
+    # via fastapi
+orjson==3.13.0
+    # via gradio
+oss2==2.19.1
+    # via funasr
+packaging==26.4
+    # via
+    #   accelerate
+    #   altair
+    #   datasets
+    #   gradio
+    #   gradio-client
+    #   huggingface-hub
+    #   hydra-core
+    #   ipykernel
+    #   kernels
+    #   lazy-loader
+    #   matplotlib
+    #   modelscope
+    #   pooch
+    #   spaces
+    #   streamlit
+    #   tensorboardx
+    #   torch-complex
+    #   transformers
+pandas==3.1.2
+    # via
+    #   datasets
+    #   gradio
+    #   streamlit
+parso==0.8.8
+    # via jedi
+pexpect==4.9.0
+    # via ipython
+pillow==13.0.0
+    # via
+    #   gradio
+    #   matplotlib
+    #   streamlit
+platformdirs==4.14.10
+    # via
+    #   jupyter-core
+    #   pooch
+pooch==1.9.0
+    # via librosa
+prompt-toolkit==3.0.53
+    # via ipython
+propcache==0.5.4
+    # via
+    #   aiohttp
+    #   yarl
+protobuf==7.37.0
+    # via
+    #   streamlit
+    #   tensorboardx
+psutil==7.2.2
+    # via
+    #   accelerate
+    #   ipython
+ptyprocess==0.7.0
+    # via pexpect
+pure-eval==0.2.4
+    # via stack-data
+pyahocorasick==2.3.1
+    # via textsearch
+pyarrow==26.0.1
+    # via
+    #   datasets
+    #   streamlit
+pycparser==3.12
+    # via cffi
+pycryptodome==4.8.0
+    # via oss2
+pydantic==2.14.4
+    # via
+    #   fastapi
+    #   gradio
+    #   spaces
+    #   typer
+    #   voxcpm
+pydantic-core==2.50.5
+    # via pydantic
+pydeck==0.9.4
+    # via streamlit
+pydub==0.25.1
+    # via gradio
+pygments==2.21.0
+    # via
+    #   ipython
+    #   ipython-pygments-lexers
+    #   rich
+pynndescent==0.8.0
+    # via umap-learn
+pyparsing==3.3.3
+    # via matplotlib
+python-dateutil==4.0.0
+    # via
+    #   jupyter-client
+    #   matplotlib
+    #   pandas
+python-multipart==0.0.34
+    # via
+    #   gradio
+    #   streamlit
+pytz==2026.6
+    # via gradio
+pyyaml==6.0.4
+    # via
+    #   accelerate
+    #   argbind
+    #   datasets
+    #   funasr
+    #   gradio
+    #   huggingface-hub
+    #   kernels
+    #   omegaconf
+    #   transformers
+pyzmq==27.3.0
+    # via
+    #   ipykernel
+    #   jupyter-client
+rapidfuzz==3.14.7
+    # via funasr
+referencing==0.37.0
+    # via
+    #   jsonschema
+    #   jsonschema-specifications
+regex==2026.12.10
+    # via
+    #   funasr
+    #   tiktoken
+    #   transformers
+requests==2.34.2
+    # via
+    #   datasets
+    #   funasr
+    #   modelscope
+    #   modelscope-hub
+    #   oss2
+    #   pooch
+    #   streamlit
+    #   tiktoken
+rich==15.0.0
+    # via typer
+rpds-py==2026.9.1
+    # via
+    #   jsonschema
+    #   referencing
+safehttpx==0.1.7
+    # via gradio
+safetensors==0.8.0
+    # via
+    #   accelerate
+    #   funasr
+    #   transformers
+    #   voxcpm
+scikit-learn==1.10.0
+    # via
+    #   librosa
+    #   pynndescent
+    #   umap-learn
+scipy==1.18.1
+    # via
+    #   funasr
+    #   librosa
+    #   pynndescent
+    #   scikit-learn
+    #   umap-learn
+semantic-version==2.10.0
+    # via gradio
+sentencepiece==0.2.3
+    # via funasr
+setuptools==84.2.1
+    # via
+    #   modelscope
+    #   torch
+    #   triton
+shellingham==1.5.4
+    # via typer
+simplejson==4.3.0
+    # via voxcpm
+six==1.17.0
+    # via oss2
+sortedcontainers==2.4.0
+    # via voxcpm
+soundfile==0.13.1
+    # via
+    #   -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+    #   funasr
+    #   librosa
+    #   transformers
+    #   voxcpm
+soxr==1.2.0
+    # via
+    #   librosa
+    #   transformers
+spaces==0.53.0
+    # via voxcpm
+stack-data==0.6.3
+    # via ipython
+starlette==1.10.0
+    # via
+    #   fastapi
+    #   gradio
+    #   streamlit
+streamlit==1.68.0
+    # via -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+sympy==1.14.0
+    # via torch
+tensorboardx==2.6.5
+    # via funasr
+textsearch==0.0.24
+    # via contractions
+threadpoolctl==3.8.0
+    # via
+    #   funasr
+    #   scikit-learn
+tiktoken==0.14.0
+    # via funasr
+tokenizers==0.23.3
+    # via transformers
+tomlkit==0.14.0
+    # via
+    #   gradio
+    #   kernels
+torch==2.8.0
+    # via
+    #   -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+    #   accelerate
+    #   torchaudio
+    #   transformers
+    #   voxcpm
+torch-complex==0.4.4
+    # via funasr
+torchaudio==2.8.0
+    # via
+    #   -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+    #   transformers
+    #   voxcpm
+torchcodec==0.7.0
+    # via
+    #   -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+    #   voxcpm
+tornado==6.6.2
+    # via
+    #   ipykernel
+    #   jupyter-client
+tqdm==4.70.1
+    # via
+    #   datasets
+    #   funasr
+    #   huggingface-hub
+    #   modelscope
+    #   modelscope-hub
+    #   transformers
+    #   umap-learn
+    #   voxcpm
+traitlets==5.16.1
+    # via
+    #   ipykernel
+    #   ipython
+    #   jupyter-client
+    #   jupyter-core
+    #   matplotlib-inline
+transformers @ git+https://github.com/huggingface/transformers@ed2cd1f4febbf842ab523a646d592fc749d51143
+    # via
+    #   -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+    #   funasr
+    #   voxcpm
+triton==3.4.0
+    # via torch
+truststore==0.10.5
+    # via
+    #   httpcore2
+    #   httpx2
+typeguard==4.7.0
+    # via inflect
+typer==0.29.3
+    # via
+    #   gradio
+    #   hf-gradio
+    #   transformers
+typing-extensions==4.16.0
+    # via
+    #   aiohttp
+    #   aiosignal
+    #   altair
+    #   anyio
+    #   fastapi
+    #   gradio
+    #   gradio-client
+    #   httpx2
+    #   huggingface-hub
+    #   jupyter-client
+    #   librosa
+    #   opentelemetry-api
+    #   pydantic
+    #   pydantic-core
+    #   referencing
+    #   spaces
+    #   starlette
+    #   streamlit
+    #   torch
+    #   typeguard
+    #   typing-inspection
+typing-inspection==0.4.5
+    # via
+    #   fastapi
+    #   pydantic
+tzdata==2026.6
+    # via python-dateutil
+umap-learn==0.6.0
+    # via funasr
+urllib3==2.8.0
+    # via
+    #   modelscope
+    #   modelscope-hub
+    #   requests
+uvicorn==0.57.0
+    # via
+    #   gradio
+    #   streamlit
+voxcpm @ git+https://github.com/OpenBMB/VoxCPM.git@cce58a5b59303c9bd63d12f23afe6a49a4a80c59
+    # via -r /tmp/claude-0/-root-Attia-s-Files-STT-TTS/98b9d104-15f3-443c-94ea-9f62c2e8f257/scratchpad/req_candidate.txt
+watchdog==7.1.1
+    # via streamlit
+wcwidth==0.9.6
+    # via prompt-toolkit
+websockets==17.4
+    # via
+    #   funasr
+    #   streamlit
+wetext==0.2.1
+    # via voxcpm
+xxhash==4.1.0
+    # via datasets
+yarl==1.25.1
+    # via aiohttp
