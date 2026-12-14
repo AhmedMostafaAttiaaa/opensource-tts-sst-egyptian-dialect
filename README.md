@@ -19,7 +19,7 @@ Turn **Egyptian Arabic audio into text**, and **Egyptian Arabic text into speech
 You need **Python 3.11 or 3.12**, **git** and **ffmpeg** (for formats other than wav/mp3, e.g. m4a), about **20 GB of free disk** (the models are about 14 GB) and, on a CPU, **at least 16 GB of RAM**.
 
 ```bash
-git clone <your-repo-url> egyptian-stt-tts && cd egyptian-stt-tts
+git clone https://github.com/AhmedMostafaAttiaaa/opensource-tts-sst-egyptian-dialect.git egyptian-stt-tts && cd egyptian-stt-tts
 python3 -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
 
 # CPU only? Install the small CPU build of PyTorch first (skip this line if you have an NVIDIA GPU):
